@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A.D Hub</title>
+<style>
+body{
+text-align:center;
+background:#f5f5f5;
+font-family:Arial;
+}
+h1{color:black;}
+button{
+padding:10px 20px;
+background:black;
+color:white;
+}
+</style>
+</head>
+<body>
+
+<h1>A.D Hub Shoes Store</h1>
+<p>Welcome to our website</p>
+
+<button onclick="showmsg()">Click</button>
+
+<script>
+function showmsg(){
+alert("Website Running Successfully");
+}
+</script>
+
+</body>
+</html>
